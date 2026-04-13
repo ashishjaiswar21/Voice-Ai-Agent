@@ -1,0 +1,9 @@
+# Security: Hide environment variables and API keys
+.env
+# Environment: Ignore the virtual environment folder
+venv/
+# Project Specific: Ignore the output folder so you don't upload test files
+output/
+# Python: Ignore compiled python caches
+__pycache__/
+*.pyc
